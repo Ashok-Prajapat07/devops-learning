@@ -1,0 +1,6 @@
+# Roz GitHub par push karne ke commands
+
+git status                    # Check karo kaunsi files change hui hain
+git add .                     # Saari nayi aur badli hui files select (stage) karo
+git commit -m "apna message"  # Changes ko ek short message ke saath save karo
+git push                      # Saved code ko GitHub par upload (push) karo
